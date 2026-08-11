@@ -1,70 +1,69 @@
-# Repositorio de repasos · Módulo 0 · Data Science II
+# 03 · Cómo definir problemas de datos con claridad
 
-> **Repo umbrella** con las 3 unidades del Módulo 0 (repaso previo a Machine Learning).
-> Cada unidad vive en su **propia rama**. Este `main` es la página de inicio.
+> **Rama:** `03-definir-problemas-datos`
+> **Unidad:** 3 de 3 del Módulo 0 (Data Science II)
+> **← Volver al landing:** [README de `main`](https://github.com/denparra/repaso-python-ds#readme)
+> **🚧 Estado:** scaffold — el contenido se completará cuando se desarrolle la unidad.
 
-## Unidades
+Práctica de **definición de problemas de datos** correspondiente a la Unidad 3 de la materia *Data Science II (Machine Learning)* de Coderhouse.
 
-| # | Unidad | Rama | Contenido |
-|---|---|---|---|
-| **01** | Repaso de Python para análisis de datos | [`01-repaso-python`](https://github.com/denparra/repaso-python-ds/tree/01-repaso-python) | Notebook + apunte de Python básico. |
-| **02** | Sintaxis SQL fundamental para consultar tablas | [`02-sql-fundamentos`](https://github.com/denparra/repaso-python-ds/tree/02-sql-fundamentos) | Queries SQL, datos de muestra, notebook. |
-| **03** | Cómo definir problemas de datos con claridad | [`03-definir-problemas-datos`](https://github.com/denparra/repaso-python-ds/tree/03-definir-problemas-datos) | Plantillas y casos para definir proyectos. |
+> **Estado:** 🚧 Repositorio scaffold — el contenido se completará cuando se desarrolle la unidad.
 
-## ¿Cómo navegar?
+## Objetivo
 
-```bash
-# Clonar el repo
-git clone https://github.com/denparra/repaso-python-ds.git
-cd repaso-python-ds
+Aprender a **formular un problema de datos** antes de escribir una sola línea de código. La mayoría de proyectos de ML fallan no por falta de modelos, sino por **preguntas mal planteadas**.
 
-# Listar las ramas disponibles
-git branch -a
-
-# Cambiar a la unidad que quieras estudiar
-git checkout 01-repaso-python    # Python
-git checkout 02-sql-fundamentos  # SQL
-git checkout 03-definir-problemas-datos  # Definición de problemas
-```
-
-## ¿Por qué un solo repo con ramas?
-
-Porque las 3 unidades son **parte del mismo curso** y el repo se subió a GitHub como una sola pieza. Cada rama contiene la práctica completa de su unidad, sin contaminarse con el contenido de las otras.
-
-## Estructura típica de cada rama
+## Estructura del repositorio
 
 ```
-rama-cualquiera/
-├── README.md        ← portada + cómo ejecutar
+problemas-datos-ds/
+├── README.md                          ← este archivo
 ├── .gitignore
-├── data/            ← (cuando aplique) datasets de muestra
-├── notebooks/       ← Jupyter Notebooks
-├── scripts/         ← scripts ejecutables
-├── sql/             ← (solo en 02) archivos .sql numerados
-├── docs/            ← apuntes por tarea
-├── templates/       ← (solo en 03) plantillas reutilizables
-└── casos-practicos/ ← (solo en 03) casos para practicar
+├── templates/                         ← plantillas reutilizables
+│   ├── problem_statement.md           ← plantilla de "Statement of Work"
+│   └── metricas_exito.md              ← plantilla de métricas
+├── casos-practicos/                   ← casos para practicar (TBD)
+│   └── README.md
+└── docs/                              ← apuntes por tema (TBD)
+    └── README.md
 ```
 
-## Orden de estudio sugerido
+## Cómo usar este repo
 
-```
-       01 (Python)            herramientas para manipular
-            │
-            ▼
-       ┌────┴────┐
-       ▼         ▼
-   02 (SQL)   03 (Problemas)
-   extraer     formular
-       │         │
-       └────┬────┘
-            ▼
-       MODULO 1  →  Machine Learning con Scikit-Learn
-```
+1. **Leé los apuntes** en `docs/` cuando estén disponibles.
+2. **Estudiá los casos prácticos** en `casos-practicos/`.
+3. **Usá las plantillas** en `templates/` para tus propios proyectos.
+4. **Iterá** sobre la definición hasta que sea testeable y medible.
 
-## Materia
+## Temas cubiertos (plan)
 
-- **Carrera:** Data Scientist — Coderhouse
-- **Curso:** Data Science II — Machine Learning
-- **Cohorte:** Jul–Nov 2026
-- **Estudiante:** @denparra
+- [ ] Diferencia entre pregunta de negocio y pregunta de datos.
+- [ ] Marco SMART aplicado a problemas de datos.
+- [ ] Definición de variable objetivo (target) y features.
+- [ ] Tipos de problema: clasificación, regresión, clustering, detección de anomalías.
+- [ ] Métricas de éxito: accuracy, precision/recall, RMSE, MAE, F1.
+- [ ] Alcance: qué datos hay, qué datos faltan, qué se puede inferir.
+- [ ] Criterios de viabilidad técnica y de negocio.
+- [ ] Plantilla de "Problem Statement" para un proyecto de datos.
+- [ ] Anti-patrones: "quiero usar deep learning" sin tener claro el target.
+
+## Conexión con el resto del curso
+
+| Unidad | Aporte | Relación con esta |
+|---|---|---|
+| 01 · Python | Herramientas para manipular datos. | Esta unidad define **qué** se manipula. |
+| 02 · SQL | Herramientas para extraer datos. | Esta unidad define **de dónde** vienen y por qué. |
+| **03 · Esta** | Marco para **formular el problema**. | Cierra el triángulo: **qué + de dónde + por qué**. |
+| 04 · ML (modulo 1) | Algoritmos de modelado. | Esta unidad define **qué modelo** tiene sentido. |
+
+## Recursos preliminares
+
+- 📖 *Data Science for Business* — Foster Provost & Tom Fawcett (Cap. 1-2).
+- 📖 *Designing Machine Learning Systems* — Chip Huyen (Cap. 1 y 2).
+- 🌐 [Google's "People + AI Guidebook"](https://pair.withgoogle.com/guidebook/)
+- 🎥 [StatQuest — Statistics and Machine Learning (YouTube)](https://www.youtube.com/@statquest)
+- 📝 [Kaggle — Problem Definition Tutorials](https://www.kaggle.com/learn)
+
+## Licencia
+
+MIT — usar libremente para aprender y enseñar.
