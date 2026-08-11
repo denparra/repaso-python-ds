@@ -22,5 +22,10 @@ env/
 .DS_Store
 Thumbs.db
 
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
 # Logs
 *.log
